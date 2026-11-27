@@ -1,6 +1,6 @@
 # Local Data Platform (`local-data-platform`)
 
-A lean, self-hosted analytics engineering stack built on the philosophy that you don't need big data or expensive cloud warehouses to make data-driven decisions.
+A lean, self-hosted analytics engineering stack built on the philosophy that you don't need big data or expensive cloud warehouses to make data-driven decisions.   [?](https://northgraindata.com/blog/you-dont-need-big-data-to-make-data-driven-decisions)
 
 ## Stack
 * **Orchestration:** [Dagster](https://dagster.io/)
